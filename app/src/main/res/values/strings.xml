@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orvansi Bridge</string>
+    <string name="share_target_label">Send to Orvansi Vault</string>
+    <string name="accessibility_service_label">Orvansi Code Capture</string>
+    <string name="accessibility_service_description">Captures Gemini code blocks into private internal storage when Copy is tapped and provides a floating zero-clipboard PASTE button for Termux.</string>
+    <string name="ime_service_label">Orvansi Bridge IME</string>
+    <string name="ime_subtype_label">Chunked Streamer</string>
+</resources>

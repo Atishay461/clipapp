@@ -1,0 +1,3 @@
+-keep class com.orvansi.codebridge.termux.TermuxResultReceiver { *; }
+-keep class com.orvansi.codebridge.capture.GeminiCodeCaptureService { *; }
+-keep class com.orvansi.codebridge.ime.OrvansiBridgeIme { *; }
